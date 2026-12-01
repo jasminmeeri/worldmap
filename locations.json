@@ -1,0 +1,456 @@
+[
+  {
+    "id": 1,
+    "city": "Seoul, South Korea",
+    "title": "Concert Night in Gangnam",
+    "category": "concert",
+    "lat": 37.5172,
+    "lng": 127.0473,
+    "date": "September 2026",
+    "image": "images/psy.jpg",
+    "note": "Seeing the legendary PSY and many other K-pop artists!"
+  },
+  {
+    "id": 2,
+    "city": "San Francisco, USA",
+    "title": "Golden Gate & China Town",
+    "category": "travel",
+    "lat": 37.7749,
+    "lng": -122.4194,
+    "date": "September 2026",
+    "image": "images/california.jpg",
+    "note": "Foggy morning views by the bay and trying local cuisine from Chinatown."
+  },
+{
+    "id": 3,
+    "city": "Helsinki, Finland",
+    "title": "Suomenlinna Ferry",
+    "category": "travel",
+    "lat": 60.1454,
+    "lng": 24.9881,
+    "date": "Summer 2026",
+    "image": "images/suomenlinna.jpg",
+    "note": "Taking the ferry to Suomenlinna despite the summer rain."
+  },
+
+  {
+    "id": 4,
+    "city": "Santa Clara, California",
+    "title": "First Trip to California",
+    "category": "travel",
+    "lat": 37.3541,
+    "lng": -121.9552,
+    "date": "September 2026",
+    "image": "images/santaclara.jpg",
+    "note": "Visiting sunny California for the first time."
+  },
+
+{
+    "id": 5,
+    "city": "Sydney, Australia",
+    "title": "First Time Down Under",
+    "category": "travel",
+    "lat": -33.8688,
+    "lng": 151.2093,
+    "date": "October 2026",
+    "image": "images/australia.jpg",
+    "note": "Visiting Down Under for the first time, can't believe I made it this far from home!"
+  },
+
+  {
+    "id": 6,
+    "city": "Busan, South Korea",
+    "title": "BTS World Tour 'ARIRANG'",
+    "category": "concert",
+    "lat": 35.1901,
+    "lng": 129.0583,
+    "date": "June 2026",
+    "image": "images/btsbusan.jpg",
+    "note": "BTS World Tour 'ARIRANG' at Busan Asiad Main Stadium."
+  },
+
+  {
+    "id": 7,
+    "city": "Brussels, Belgium",
+    "title": "BTS World Tour 'ARIRANG'",
+    "category": "concert",
+    "lat": 50.8953,
+    "lng": 4.3340,
+    "date": "July 2026",
+    "image": "images/btsbrussels.jpg",
+    "note": "BTS World Tour 'ARIRANG' at King Baudouin Stadium two nights in a row!"
+  },
+
+  {
+    "id": 8,
+    "city": "Helsinki, Finland",
+    "title": "Helsinki Live Shows",
+    "category": "concert",
+    "lat": 60.1699,
+    "lng": 24.9384,
+    "date": "2026",
+    "image": "images/keikat.jpg",
+    "note": "Various amazing concerts this year once again!"
+  },
+
+{
+    "id": 9,
+    "city": "New York City, USA",
+    "title": "City Streets & Skyline Views",
+    "category": "travel",
+    "lat": 40.7128,
+    "lng": -74.0060,
+    "date": "March 2026",
+    "image": "images/newyork.jpg",
+    "note": "Exploring New York City in March."
+  },
+
+  {
+    "id": 10,
+    "city": "Niagara Falls, USA",
+    "title": "Niagara Falls",
+    "category": "travel",
+    "lat": 43.0844,
+    "lng": -79.0615,
+    "date": "March 2026",
+    "image": "images/niagara.jpg",
+    "note": "Seeing the massive waterfalls up close."
+  },
+
+  {
+    "id": 11,
+    "city": "Niagara-on-the-Lake, Canada",
+    "title": "Lakeside Town & Heritage Streets",
+    "category": "travel",
+    "lat": 43.2557,
+    "lng": -79.0715,
+    "date": "March 2026",
+    "image": "images/canada.jpg",
+    "note": "Strolling through the charming historic town by Lake Ontario."
+  },
+
+  {
+    "id": 12,
+    "city": "Brussels, Belgium",
+    "title": "Summer Walk & Waffles",
+    "category": "travel",
+    "lat": 50.8466,
+    "lng": 4.3528,
+    "date": "June 2026",
+    "image": "images/brussels.jpg",
+    "note": "Exploring charming streets in June."
+  },
+
+  {
+    "id": 13,
+    "city": "Luxembourg City, Luxembourg",
+    "title": "Old Town & Bock Casemates",
+    "category": "travel",
+    "lat": 49.6116,
+    "lng": 6.1319,
+    "date": "June 2026",
+    "image": "images/luxembourg.jpg",
+    "note": "Scenic valley views and historic fortress walks in Luxembourg."
+  },
+
+  {
+    "id": 14,
+    "city": "Osaka, Japan",
+    "title": "Dotonbori Nights & Street Food",
+    "category": "travel",
+    "lat": 34.6937,
+    "lng": 135.5023,
+    "date": "January 2026",
+    "image": "images/osaka.jpg",
+    "note": "Takoyaki, warm ramen and cold winter evenings in Osaka."
+  },
+
+  {
+    "id": 15,
+    "city": "Nara, Japan",
+    "title": "Nara Park & Traditional Mochi",
+    "category": "travel",
+    "lat": 34.6851,
+    "lng": 135.8048,
+    "date": "January 2026",
+    "image": "images/nara.jpg",
+    "note": "Meeting the friendly deer and eating traditional mochi in Nara."
+  },
+
+  {
+    "id": 16,
+    "city": "Kyoto, Japan",
+    "title": "Temples & Arashiyama",
+    "category": "travel",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "date": "January 2026",
+    "image": "images/kyoto.jpg",
+    "note": "Peaceful shrine walks and traditional streets in Kyoto."
+  },
+
+  {
+    "id": 17,
+    "city": "Tokyo, Japan",
+    "title": "City Lights & Neighborhood Walks",
+    "category": "travel",
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "date": "January 2026",
+    "image": "images/tokyo.jpg",
+    "note": "Exploring Shibuya, Shinjuku, and cozy cafés across Tokyo."
+  },
+
+  {
+    "id": 18,
+    "city": "Las Palmas, Gran Canaria",
+    "title": "Winter Sun & Sand Dunes",
+    "category": "travel",
+    "lat": 28.1235,
+    "lng": -15.4363,
+    "date": "February 2026",
+    "image": "images/grancanaria.jpg",
+    "note": "Escaping the Nordic winter for ocean breezes in Gran Canaria."
+  },
+
+  {
+    "id": 19,
+    "city": "Vienna, Austria",
+    "title": "Spring Palaces & Coffeehouses",
+    "category": "travel",
+    "lat": 48.2082,
+    "lng": 16.3738,
+    "date": "April 2026",
+    "image": "images/vienna.jpg",
+    "note": "Grand architecture and classic Viennese coffeehouse culture in April."
+  },
+
+  {
+    "id": 20,
+    "city": "Bratislava, Slovakia",
+    "title": "Old Town & Danube Views",
+    "category": "travel",
+    "lat": 48.1486,
+    "lng": 17.1077,
+    "date": "April 2026",
+    "image": "images/slovakia.jpg",
+    "note": "A spring trip across the border to Bratislava and its Old Town."
+  },
+
+  {
+    "id": 21,
+    "city": "Ljubljana, Slovenia",
+    "title": "Ljubljanica River & Dragon Bridge",
+    "category": "travel",
+    "lat": 46.0569,
+    "lng": 14.5058,
+    "date": "May 2026",
+    "image": "images/ljubljana.jpg",
+    "note": "Riverside cafés and beautiful mountains in Ljubljana."
+  },
+
+  {
+    "id": 22,
+    "city": "Busan, South Korea",
+    "title": "Haeundae Beach & Coastal Walks",
+    "category": "travel",
+    "lat": 35.1587,
+    "lng": 129.1604,
+    "date": "June 2026",
+    "image": "images/busan.jpg",
+    "note": "Ocean views and beach walks in Busan."
+  },
+
+  {
+    "id": 23,
+    "city": "Jeju Island, South Korea",
+    "title": "Island Coastline & Volcanic Trails",
+    "category": "travel",
+    "lat": 33.4996,
+    "lng": 126.5312,
+    "date": "June 2026",
+    "image": "images/jeju.jpg",
+    "note": "Exploring Jeju's scenic coastal roads and nature spots in June."
+  },
+
+  {
+    "id": 24,
+    "city": "Yongin (Everland), South Korea",
+    "title": "Wonho Live at Everland",
+    "category": "concert",
+    "lat": 37.2926,
+    "lng": 127.2034,
+    "date": "August 2026",
+    "image": "images/wonho.jpg",
+    "note": "Summer concert performance by Wonho at Everland Resort in Yongin."
+  },
+
+  {
+    "id": 25,
+    "city": "Yongin (Korean Folk Village), South Korea",
+    "title": "Korean Folk Village",
+    "category": "travel",
+    "lat": 37.2594,
+    "lng": 127.1206,
+    "date": "August 2026",
+    "image": "images/koreanfolk.jpg",
+    "note": "Exploring traditional Joseon-era houses and performances at Korean Folk Village."
+  },
+
+  {
+    "id": 26,
+    "city": "Chuncheon (Gangchon Rail Park), South Korea",
+    "title": "Gangchon Rail Park",
+    "category": "travel",
+    "lat": 37.8195,
+    "lng": 127.7145,
+    "date": "August 2026",
+    "image": "images/gangchon.jpg",
+    "note": "Pedaling along the scenic old Gyeongchun railway tracks and themed tunnels."
+  },
+
+  {
+    "id": 27,
+    "city": "Jeonju, South Korea",
+    "title": "Jeonju Hanok Village",
+    "category": "travel",
+    "lat": 35.8147,
+    "lng": 127.1526,
+    "date": "August 2026",
+    "image": "images/jeonju.jpg",
+    "note": "Wandering through traditional hanok streets and visiting traditional cafés in Jeonju."
+  },
+
+  {
+    "id": 28,
+    "city": "Gangneung, South Korea",
+    "title": "East Sea Coast & Coffee",
+    "category": "travel",
+    "lat": 37.7556,
+    "lng": 128.8961,
+    "date": "June 2026",
+    "image": "images/busstop.jpg",
+    "note": "BTS bust stop, ocean breeze by the beach and seaside cafés in Gangneung."
+  },
+
+  {
+    "id": 29,
+    "city": "Gyeongju, South Korea",
+    "title": "Ancient Silla Capital",
+    "category": "travel",
+    "lat": 35.8562,
+    "lng": 129.2247,
+    "date": "June 2026",
+    "image": "images/gyeongju.jpg",
+    "note": "Visiting historical city of Gyeongju."
+  },
+
+  {
+    "id": 30,
+    "city": "Paris, France",
+    "title": "Disneyland Paris & Eiffel Tower Picnic",
+    "category": "travel",
+    "lat": 48.8584,
+    "lng": 2.2945,
+    "date": "September 2026",
+    "image": "images/paris.jpg",
+    "note": "Magical day at Disneyland Paris and a picnic by the Eiffel Tower."
+  },
+
+  {
+    "id": 31,
+    "city": "Paris (Stade de France), France",
+    "title": "BIGBANG 2026 World Tour 'XX : COSMOS'",
+    "category": "concert",
+    "lat": 48.9244,
+    "lng": 2.3601,
+    "date": "September 19, 2026",
+    "image": "images/bigbang.jpg",
+    "note": "Seeing BIGBANG live at Stade de France on their 20th anniversary world tour."
+  },
+
+  {
+    "id": 32,
+    "city": "Turku, Finland",
+    "title": "Turku Castle & Museums",
+    "category": "travel",
+    "lat": 60.4355,
+    "lng": 22.2285,
+    "date": "November 2026",
+    "image": "images/turku.jpg",
+    "note": "Exploring medieval Turku Castle and local museums in November."
+  },
+
+  {
+    "id": 33,
+    "city": "Tampere, Finland",
+    "title": "Spy Museum & Finnish Museum of Games",
+    "category": "travel",
+    "lat": 61.5008,
+    "lng": 23.7603,
+    "date": "April 2026",
+    "image": "images/tampere.jpg",
+    "note": "Checking out unique exhibitions at the Spy Museum and the Finnish Museum of Games."
+  },
+
+  {
+    "id": 34,
+    "city": "Lake Bled, Slovenia",
+    "title": "Lake Bled & Julian Alps",
+    "category": "travel",
+    "lat": 46.3639,
+    "lng": 14.0938,
+    "date": "May 2026",
+    "image": "images/slovenia.jpg",
+    "note": "Turquoise lake water and beautiful Julian Alps scenery."
+  },
+
+  {
+    "id": 35,
+    "city": "Vintgar Gorge, Slovenia",
+    "title": "Vintgar Gorge Wooden Boardwalks",
+    "category": "travel",
+    "lat": 46.3917,
+    "lng": 14.0842,
+    "date": "May 2026",
+    "image": "images/vintgar.jpg",
+    "note": "Walking along wooden boardwalks above emerald river rapids with beautiful Alps views."
+  },
+
+  {
+    "id": 36,
+    "city": "Sausalito, California",
+    "title": "Waterfront Views & Ferry Ride",
+    "category": "travel",
+    "lat": 37.8591,
+    "lng": -122.4853,
+    "date": "September 2026",
+    "image": "images/sausalito.jpg",
+    "note": "Crossing the bay to Sausalito for waterfront views and amazing food."
+  },
+
+  {
+    "id": 37,
+    "city": "Muir Woods, California",
+    "title": "Giant Redwoods & Forest Trails",
+    "category": "travel",
+    "lat": 37.8912,
+    "lng": -122.5808,
+    "date": "September 2026",
+    "image": "images/muirwoods.jpg",
+    "note": "Walking beneath enormous redwoods in Muir Woods."
+  },
+
+  {
+    "id": 38,
+    "city": "Seoul, South Korea",
+    "title": "My Soul City",
+    "category": "travel",
+    "lat": 37.5665,
+    "lng": 126.9780,
+    "date": "2026",
+    "image": "images/seoul.jpg",
+    "note": "Travelled to Seoul more than 5 times this year! Did an exchange, went hiking, took a dance class, visited various cafés, and much much more!"
+  }
+
+]

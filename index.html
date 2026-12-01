@@ -1,1 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jasmin's Travel & Concert Map 2026</title>
 
+  <!-- Leaflet CSS for the map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="app-header">
+    <h1>Jasmin's Travel & Concert Map 2026</h1>
+    <p>Click a pin on the map for a picture and details about the memory! Zoom in to see more pins on the map (<span id="pin-count">0</span> places shown)</p>
+
+<!-- Filter Buttons -->    
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="all">All Pins</button>
+      <button class="filter-btn" data-category="concert">Concerts</button>
+      <button class="filter-btn" data-category="travel">Travel</button>
+    </div>
+<!-- Location Jump and Reset Map -->
+      <div class="map-actions">
+        <select id="city-select" class="city-select" aria-label="Jump to a location">
+          <option value="">Jump to a location...</option>
+        </select>
+        <button id="reset-map-btn" class="reset-btn" type="button">Reset Map</button>
+      </div>
+    
+
+  </header>
+
+  <main>
+    <div id="map"></div>
+
+    <aside class="map-legend" aria-label="Map pin legend">
+      <div class="legend-item">
+        <span class="legend-dot pin-concert"></span>
+        <span>Concerts</span>
+      </div>
+      <div class="legend-item">
+        <span class="legend-dot pin-travel"></span>
+        <span>Travel</span>
+      </div>
+    </aside>
+  </main>
+
+  <!-- External JS Libraries used -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- Custom JS -->
+  <script src="app.js"></script>
+</body>
+</html>

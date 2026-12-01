@@ -1,1 +1,232 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f2f0ed; /* Soft warm stone */
+  color: #2d3a34;
+}
+
+/* Header, Filter Buttons, City Dropdown & Reset Button */
+.app-header {
+  text-align: center;
+  padding: 18px 15px;
+  background-color: #e8e5e0; 
+  border-bottom: 2px solid #d5d0c8;
+}
+
+.app-header h1 {
+  font-size: 1.8rem;
+  color: #2f5241;
+  margin-bottom: 5px;
+}
+
+.app-header p {
+  font-size: 0.95rem;
+  color: #2d3a34;
+  margin-bottom: 14px;
+}
+
+/* Centered toolbar */
+.controls-bar {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Segmented Filter Container */
+.filter-buttons {
+  display: inline-flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  background-color: #f9f8f6;
+  border: 1px solid #8fb39e;
+  border-radius: 22px;
+  padding: 3px;
+  gap: 3px;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 18px;
+  background-color: transparent;
+  color: #2f5241;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  background-color: #e3ece5;
+  color: #2f5241;
+}
+
+.filter-btn.active {
+  background-color: #4a7c63;
+  color: #f9f8f6;
+}
+
+/* Location Dropdown and Reset Map */
+.map-actions {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* City Select Dropdown */
+.city-select {
+  max-width: 340px;
+  padding: 8px 14px;
+  border: 1px solid #8fb39e;
+  border-radius: 20px;
+  background-color: #f9f8f6;
+  color: #2f5241;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  text-overflow: ellipsis;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.city-select:hover,
+.city-select:focus {
+  border-color: #4a7c63;
+  background-color: #e3ece5;
+  color: #2f5241;
+}
+
+/* Reset Map Button */
+.reset-btn {
+  padding: 8px 14px;
+  border: 1px solid #8fb39e;
+  border-radius: 20px;
+  background-color: #f9f8f6;
+  color: #2f5241;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.reset-btn:hover {
+  background-color: #4a7c63;
+  border-color: #4a7c63;
+  color: #f9f8f6;
+}
+
+/* Map Container & Styling */
+main {
+  position: relative;
+}
+
+#map {
+  height: calc(100vh - 155px);
+  width: 100%;
+}
+
+/* Clean, slightly softened OpenStreetMap, where the sea is not so bright blue but a bit muted */
+.leaflet-tile-pane {
+  filter: saturate(0.45) brightness(1.02);
+}
+
+/* Custom Pins categorized & floating map "Floating Legend" */
+.custom-pin {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 3px solid #f9f8f6;
+  box-shadow: 0 2px 6px rgba(45, 58, 52, 0.3);
+}
+
+.pin-concert {
+  background-color: #2d5a43; /* Forest green for concerts */
+}
+
+.pin-travel {
+  background-color: #2b6cb0; /* Blue for travel */
+}
+
+.map-legend {
+  position: absolute;
+  bottom: 24px;
+  right: 16px;
+  z-index: 1000;
+  background-color: rgba(232, 229, 224, 0.95);
+  border: 1px solid #d5d0c8;
+  border-radius: 12px;
+  padding: 10px 14px;
+  box-shadow: 0 4px 12px rgba(45, 58, 52, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2d3a34;
+}
+
+.legend-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid #f9f8f6;
+  box-shadow: 0 1px 4px rgba(45, 58, 52, 0.25);
+  flex-shrink: 0;
+}
+
+/* SweetAlert2 Popup Cards */
+.beige-popup {
+  background-color: #f9f8f6 !important;
+  color: #2d3a34 !important;
+  border: 2px solid #d5d0c8 !important;
+  border-radius: 16px !important;
+}
+
+.beige-popup .swal2-title {
+  color: #2f5241 !important;
+}
+
+.popup-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  color: #f9f8f6;
+}
+
+.badge-concert {
+  background-color: #2d5a43;
+}
+
+.badge-travel {
+  background-color: #2b6cb0;
+}
+
+.popup-image {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
